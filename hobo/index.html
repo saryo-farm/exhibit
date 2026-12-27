@@ -288,7 +288,7 @@ ZD=[['쥐',`子夜|자야|고요한 한밤|자시|밤
 犬月|견월|달 보고 짖는 개|개|달`],['돼지',`福猪|복저|복스러운 돼지|복|돼지
 野猪|야저|들판을 달리는 멧돼지|들|돼지`]].map(z=>[z[0],W(z[1],'x')]);
 const yr=y=>{const s=((y-4)%10+10)%10,b=((y-4)%12+12)%12,e=YE[s>>1];return{gz:GAN[s]+JI[b],e:e[0],col:e[1],an:ZD[b][0],p:e[2],z:ZD[b][1]}};
-const TAIL=new Set([...'軒窓庭樓園']);
+const TAIL=new Set([...'軒窓庭樓園燈影濤']);
 const R=n=>Math.floor(Math.random()*n);let seen=[];
 function one(pool,long){while(seen.length>Math.min(40,Math.floor(pool.length/2)-1))seen.shift();for(let i=0;i<400;i++){let e=pool[R(pool.length)],h=e[0],k=e[1],m=e[3]==='v'?e[2]+' 사람':e[2],c=e[4];
   if(long){if(e[3]==='x'||TAIL.has(h[1])||h[1]==='山')continue;const L=X[e[3]],s=L[R(L.length)];if(s[0]==='漁人'&&!'溪江湖潭洲浦濤海島'.includes(h[1])||s[0]==='樵夫'&&!'峯巖谷岡林'.includes(h[1])||s[0]==='山人'&&!'峯巖谷岡溪'.includes(h[1])||s[0]==='山房'&&!'峯巖谷溪'.includes(h[1]))continue;
